@@ -126,8 +126,8 @@ export default function Footer() {
             </h4>
             <p className="text-slate-400 mb-2">THE YATI KITCHEN</p>
             <p className="text-slate-400 mb-2">202303143855 (LA0058339-D)</p>
-            <p className="text-slate-400">
-              Licensed accommodation operator and provider
+            <p className="text-slate-400 mb-2">
+              Tax Identification No. (TIN) IG 27794358020
             </p>
           </div>
         </div>
