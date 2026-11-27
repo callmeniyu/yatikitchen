@@ -77,3 +77,142 @@ html {
 
 @layer base {
 }
+
+/* Print Styles - replicate the on-screen dark theme while ensuring text remains legible
+   even if the user has disabled background graphics in the print dialog. */
+/* Temporarily disabled for PDF generation 
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body {
+    background: #0f172a !important;
+    color: #e2e8f0 !important;
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at top left, rgba(167, 221, 161, 0.18), transparent 55%),
+      radial-gradient(circle at bottom right, rgba(167, 221, 161, 0.1), transparent 50%),
+      #0f172a;
+  }
+
+  .min-h-screen,
+  section,
+  header,
+  main,
+  footer,
+  .bg-slate-800,
+  .bg-slate-800\/50,
+  .bg-gradient-to-br,
+  .bg-gradient-to-r {
+    background-color: rgba(15, 23, 42, 0.96) !important;
+    background-image: none !important;
+    color: #e2e8f0 !important;
+  }
+
+  .bg-\[\#a7dda1\],
+  .bg-\[\#8bc786\],
+  .from-\[\#a7dda1\],
+  .to-\[\#8bc786\] {
+    background-color: #1b4227 !important;
+    border: 1px solid #a7dda1 !important;
+    color: #e2f5e0 !important;
+  }
+
+  .text-white,
+  .text-slate-100,
+  .text-slate-200,
+  .text-slate-300 {
+    color: #f8fafc !important;
+    -webkit-text-stroke: 0.2px rgba(15, 23, 42, 0.85);
+    text-shadow: 0 0 1px rgba(15, 23, 42, 0.65);
+  }
+
+  .text-\[\#a7dda1\],
+  .text-emerald-400,
+  .text-emerald-500 {
+    color: #a7dda1 !important;
+    -webkit-text-stroke: 0.15px rgba(4, 12, 20, 0.5);
+  }
+
+  .border-slate-700,
+  .border-slate-800 {
+    border-color: rgba(148, 163, 184, 0.45) !important;
+  }
+
+  img,
+  picture,
+  video {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    image-rendering: auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+  }
+
+  .fixed,
+  .sticky {
+    position: static !important;
+  }
+
+  #scrollspy-nav,
+  .scrollspy,
+  .no-print,
+  [data-no-print] {
+    display: none !important;
+  }
+
+  main,
+  .main,
+  .content,
+  motion-main,
+  [data-main] {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .backdrop-blur-md,
+  .backdrop-blur-sm {
+    backdrop-filter: none !important;
+    background-color: rgba(15, 23, 42, 0.92) !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+
+  section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 1.5rem !important;
+  }
+
+  button,
+  .btn,
+  .cta {
+    background-color: #0f8f53 !important;
+    color: #f8fafc !important;
+    border: 1px solid #a7dda1 !important;
+    box-shadow: none !important;
+  }
+
+  a {
+    color: #a7dda1 !important;
+    text-decoration: underline !important;
+  }
+}
+*/

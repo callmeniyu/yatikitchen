@@ -77,6 +77,7 @@ export default function ScrollSpyNav() {
 
   return (
     <nav
+      id="scrollspy-nav"
       aria-label="Scrollspy"
       className="fixed z-50 left-1/2 -translate-x-1/2 sm:left-6 sm:-translate-x-0
         bottom-0 md:top-1/2 transform -translate-y-1/2
